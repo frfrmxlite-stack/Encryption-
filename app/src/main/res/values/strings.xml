@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SmaliForge</string>
+    <string name="tab_inspector">Inspector</string>
+    <string name="tab_decryptor">Decryptor</string>
+    <string name="tab_export">Export</string>
+    <string name="action_analyze">Analyze</string>
+    <string name="action_load_sample">Load Sample</string>
+    <string name="action_import_file">Import File</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_decrypt">Run Cipher</string>
+    <string name="action_close">Close</string>
+    <string name="search_hint">Search methods, keys, fields...</string>
+</resources>

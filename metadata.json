@@ -1,0 +1,6 @@
+{
+  "name": "SmaliForge",
+  "description": "Smali MethodPool inspector, key extractor, and string deobfuscation workbench for Android bytecode analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
